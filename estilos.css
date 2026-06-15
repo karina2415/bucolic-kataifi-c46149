@@ -1,0 +1,162 @@
+/* 1. Cambiamos el fondo de la página y la letra *//* 1. Cambiamos el fondo de la página y la letra */
+body {
+ background-color: #f0f4f8; /* Color gris azulado limpio */
+ font-family: sans-serif; /* Letra limpia y moderna */
+ color: #333333; /* Texto gris oscuro */
+ padding: 20px;
+}
+/* 2. Centramos y ordenamos los bloques principales */
+header, main, footer {
+ max-width: 1000px; /* Limita el ancho en pantallas grandes */
+ margin: 15px auto; /* Centra de forma automática horizontalmente */
+ background-color: white; /* Fondo blanco para las secciones */
+ padding: 20px;
+ border-radius: 8px; /* Bordes ligeramente redondeados */
+}
+/* 3. Estilos y alineación para los elementos internos */
+h1, h2 {
+ color: #1a365d; /* Azul marino corporativo */
+ text-align: center; /* Centra los títulos */
+}
+img {
+ display: block; /* Convierte la imagen en bloque independiente */
+ margin-left: auto; /* Centrado automático izquierdo */
+ margin-right: auto; /* Centrado automático derecho */
+ max-width: 100%; /* Evita que se deforme o desborde */
+ height: auto;
+ border-radius: 4px;
+}
+footer {
+ text-align: center;
+ font-size: 14px;
+ color: #777777;
+}
+/* ==========================================
+   ESTILOS DEL MENÚ DE NAVEGACIÓN
+   ========================================== */
+
+/* Centramos el menú y le ponemos una línea divisoria arriba */
+.menu-navegacion {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #e0e4e8; 
+}
+
+/* Diseñamos cada pestaña para que parezca un botón */
+.menu-navegacion a {
+    display: inline-block;
+    color: #1a365d;            /* Azul marino de la empresa */
+    text-decoration: none;     /* Quita el subrayado de texto común */
+    padding: 8px 16px;         /* Espacio interno para darle volumen al botón */
+    margin: 0 5px;             /* Separa las pestañas entre sí */
+    font-weight: bold;         /* Hace la letra más gruesa */
+    border-radius: 4px;        /* Bordes suavemente redondeados */
+    transition: 0.3s;          /* Hace que los cambios de color sean suaves */
+}
+
+/* Efecto mágico: cambia el color cuando pasamos el cursor por encima */
+.menu-navegacion a:hover {
+    background-color: #1a365d; /* El fondo se vuelve azul marino */
+    color: white;              /* La letra cambia a blanca */
+}
+
+/* Estilo para resaltar la pestaña de la página donde estamos parados */
+.menu-navegacion a.activo {
+    background-color: #e0f0ff; /* Fondo azul muy claro */
+    color: #1a365d;
+}
+/* ==========================================
+NUEVOS ESTILOS PARA FORMULARIO Y LISTAS
+========================================== */
+/* Alineación de la lista de servicios */
+.seccion-nosotros ul {
+padding-left: 20px;
+
+margin-top: 15px;
+}
+.seccion-nosotros li {
+margin-bottom: 12px;
+}
+/* Diseño del formulario de contacto */
+.formulario-contacto {
+display: flex;
+flex-direction: column; /* Pone los campos uno abajo del otro */
+}
+.formulario-contacto label {
+font-weight: bold;
+margin-top: 15px;
+margin-bottom: 5px;
+color: #1a365d;
+}
+.formulario-contacto input,
+.formulario-contacto textarea {
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 4px;
+font-family: sans-serif;
+}
+.formulario-contacto button {
+background-color: #1a365d;
+color: white;
+border: none;
+padding: 12px;
+margin-top: 20px;
+font-weight: bold;
+border-radius: 4px;
+cursor: pointer;
+transition: 0.3s;
+}
+.formulario-contacto button:hover {
+background-color: #2b5284;
+}
+-----------------------------------------------
+/* --- ESTILOS DEL CARRUSEL ANIMADO --- */
+.contenedor-carrusel {
+    text-align: center;
+    margin-times: 30px auto;
+}
+.carrusel {
+    overflow: hidden;
+    width: 100%;
+    max-width: 600px; /* Ancho ideal del carrusel */
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    position: relative;
+}
+.diapositivas {
+    display: flex;
+    width: 300%; /* 100% por cada una de las 3 imágenes */
+    animation: cambioCarrusel 12s infinite ease-in-out;
+}
+
+.tarjeta-carrusel {
+    width: 100%;
+    position: relative;
+}
+
+.tarjeta-carrusel img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover; /* Evita que las imágenes se distorsionen */
+    border-radius: 0; /* Resetea el borde de la imagen individual */
+}
+
+.pie-foto {
+    position: absolute;
+    bottom: 0;
+    background: rgba(26, 54, 93, 0.85); /* Fondo azul corporativo con transparencia */
+    color: white;
+    width: 100%;
+    padding: 10px 0;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Animación para que gire solo */
+@keyframes cambioCarrusel {
+    0%, 25% { transform: translateX(0); }
+    33%, 58% { transform: translateX(-33.33%); }
+    66%, 91% { transform: translateX(-66.66%); }
+    100% { transform: translateX(0); }
